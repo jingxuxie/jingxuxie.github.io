@@ -1,0 +1,125 @@
+{
+  "schema": "084_INDEPENDENT_PLUS30_COMPONENT_FULL_AND_AXIS_WORK_V1",
+  "PASS": true,
+  "work_tests_PASS": true,
+  "executed_native_rows": 1900,
+  "scopes": {
+    "whole_trial": {
+      "PASS": true,
+      "native_rows": 1900,
+      "positive_arm_axis_input_J": 0.00011794819978440193,
+      "positive_finger_axis_input_J": 0.04454270010394849,
+      "signed_finger_axis_input_J": 0.044460177020932995,
+      "signed_arm_axis_input_J": -3.5910669694063015e-05,
+      "signed_tool_axis_received_J": 0.017443641963396716,
+      "arm_to_finger_positive_axis_work_ratio": 0.002647980466140318,
+      "limit": 0.05,
+      "full_six_dimensional_power_report": {
+        "arm_input": {
+          "signed_J": -1.4600981893026613e-06,
+          "positive_J": 1.710193442969139e-05
+        },
+        "finger_input": {
+          "signed_J": 0.03170703719555013,
+          "positive_J": 0.03184600244543781
+        },
+        "tool_received": {
+          "signed_J": -0.0013603318263753583,
+          "positive_J": 1.7103770636297918e-05
+        },
+        "transfer_residual": {
+          "signed_J": 0.03306590892373619,
+          "positive_J": 0.03318364653211051
+        }
+      }
+    },
+    "main_motion_modes": {
+      "PASS": true,
+      "native_rows": 1800,
+      "positive_arm_axis_input_J": 0.00011794700086591728,
+      "positive_finger_axis_input_J": 0.04443813545818317,
+      "signed_finger_axis_input_J": 0.044355612375167684,
+      "signed_arm_axis_input_J": -3.588402629352562e-05,
+      "signed_tool_axis_received_J": 0.017443162920930847,
+      "arm_to_finger_positive_axis_work_ratio": 0.00265418428675764,
+      "limit": 0.05,
+      "full_six_dimensional_power_report": {
+        "arm_input": {
+          "signed_J": -1.5996382531804844e-06,
+          "positive_J": 1.6958797699080584e-05
+        },
+        "finger_input": {
+          "signed_J": 0.031579541245714896,
+          "positive_J": 0.03171850649560257
+        },
+        "tool_received": {
+          "signed_J": -0.001359730863690478,
+          "positive_J": 1.7103770636297914e-05
+        },
+        "transfer_residual": {
+          "signed_J": 0.032937672471152195,
+          "positive_J": 0.033055410079526525
+        }
+      }
+    },
+    "MOVE_segment_0": {
+      "PASS": true,
+      "native_rows": 1800,
+      "positive_arm_axis_input_J": 0.00011794700086591728,
+      "positive_finger_axis_input_J": 0.04443813545818317,
+      "signed_finger_axis_input_J": 0.044355612375167684,
+      "signed_arm_axis_input_J": -3.588402629352562e-05,
+      "signed_tool_axis_received_J": 0.017443162920930847,
+      "arm_to_finger_positive_axis_work_ratio": 0.00265418428675764,
+      "limit": 0.05,
+      "full_six_dimensional_power_report": {
+        "arm_input": {
+          "signed_J": -1.5996382531804844e-06,
+          "positive_J": 1.6958797699080584e-05
+        },
+        "finger_input": {
+          "signed_J": 0.031579541245714896,
+          "positive_J": 0.03171850649560257
+        },
+        "tool_received": {
+          "signed_J": -0.001359730863690478,
+          "positive_J": 1.7103770636297914e-05
+        },
+        "transfer_residual": {
+          "signed_J": 0.032937672471152195,
+          "positive_J": 0.033055410079526525
+        }
+      }
+    }
+  },
+  "full_original_declared_MAIN_is_all_rows_from100_including_recoveries_and_quiet": true,
+  "convention": "RAW full native point-force+couple, PRE geometry+midpoint pre/post velocity; sum all contact powers per tick before positive part; disjoint arm/finger dofs. Actual pre-step free-object long axis.",
+  "full_power_is_reported_NOT_new_gate": true,
+  "private_only_no_actual_credit": false,
+  "native_integrations": 0,
+  "native_forwards": 0,
+  "native_force_queries": 0,
+  "models_loaded": 1,
+  "native_API_calls": {
+    "mj_setState": 5700,
+    "mj_kinematics": 5700,
+    "mj_comPos": 5700,
+    "mj_jac": 72104
+  },
+  "bindings": {
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/evaluation/audit_thirty_actual_v1.py": "1d45ad988e9f13205bc7e4520eb76be88105a4868d4bf693595c41b922065e7f",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/evaluation/contact_power_decomposition_v1.py": "a3ea25881ffada8b67d5753b82de793627b8bb805fbc9a636dbb719ae80c3ddf",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/evaluation/independent_thumb_dp_patch_v1.py": "000e09d411344411c1a14d0e4372c0685d080aeafc343031b67ba553919857bd",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/evaluation/VOLAR_DP_TASK_ADMISSION_V1.json": "1b7e69598262608262ad19360da75f64b429eed6d003becb19f7d875aaeda105",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/028/rotary/source-v3b3/assets/sharpa_meshes/left_thumb_DP.STL": "7bd0a9187d9cca7c3136d471784db39a3593b5264e16586002f73db42292dc6e",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/028/rotary/source-v3b3/assets/sharpa_meshes/left_thumb_DP_visual.STL": "7bac46dd5699d6b2fed60fdb384199cdab7407343d61db3fc8737866096fa440",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/root/thirty-actual-v1/source.json": "821a697f6867218b9cb592ee38567ab2fc8b39555d3d4d93b0283dc2af99c9c3",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/root/thirty-actual-v1/model.mjb": "52422fccade1a517f61e796d781e11488b4375253612e9b1c31eb3eeb29d5af9",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/root/thirty-actual-v1/initial.npz": "1c32a548e71d2b9f6932556ffdbef620c8af366f78dc56fbae9ad804d9927fd0",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/root/thirty-actual-v1/native.npz": "6c9b240158ab4ecf506e295495f09e5e3ba613c090883af934fb8d13c4439cab",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/root/thirty-actual-v1/REPORT.json": "d29611902f2fc309ff015f3e5a3f158b871dba0d9ec732a62b4ec91044f07bb0",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/root/thirty-actual-v1/CONTROL_UPDATES.json": "213a9c828df6a9a3dc5a9df7e2c9e756e884ca63c75608f58a26c448b5295fc9",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/root/THIRTY_COMPONENT_PROTOCOL_V1.json": "ad61d4c5433399ad01d6ef241798d91f825e783090882f50895ab105c0ef0e69",
+    "/sdf/data/lcls/ds/ued/ued1011107/results/data/robotics/jingxu/hand_skills/084/evaluation/root-thirty-actual-work-v1.npz": "ec5b092033c0f9cece884649b713ac9335e64936e684ad0a3c73fc42ba221512"
+  }
+}

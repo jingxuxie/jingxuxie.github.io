@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "historical_profiles": 26,
+  "latest_recordings": 7,
+  "published_recordings": 33,
+  "checked_local_links": 81,
+  "native_speed": true,
+  "preload": "none",
+  "autoplay": false,
+  "scope": "One representative recording per earlier profile plus seven current components; original cohort metrics and limitations preserved; no pooled reliability claim."
+}

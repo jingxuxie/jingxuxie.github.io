@@ -1,0 +1,1025 @@
+{
+  "schema": "HAND_SKILLS_COLLABORATOR_SHOWCASE_V1",
+  "built_utc": "2026-10-28T02:04:01.321016+00:00",
+  "source_paths": [
+    "hand_skills/presentation/002/LATEST_COMPONENTS_DATA.json",
+    "hand_skills/008/results/viewer/demo/summary/summary.json",
+    "hand_skills/086/evaluation/SIGNED_SEQUENCE_ACTUAL_QUALIFICATION_V1.json",
+    "hand_skills/086/evaluation/COMMON_SIGNED_MEDIA_QA_V2.json"
+  ],
+  "source_sha256": {
+    "hand_skills/presentation/002/LATEST_COMPONENTS_DATA.json": "a934ff4b96de1af5d90f9c77bce7777b9c68ad41a632be59f000231584c4fceb",
+    "hand_skills/008/results/viewer/demo/summary/summary.json": "af31073741b765854bcd029b1e9ee2eaf60808547123e74ca8c3b4074fd47922",
+    "hand_skills/084/DEMO_DATA_V1.json": "2736dca15be3fbe5fc0468be95396fd38216bf7f7b631f66ac6fe4bab047c0fa",
+    "hand_skills/086/evaluation/SIGNED_SEQUENCE_ACTUAL_QUALIFICATION_V1.json": "3e3b3ab609fb29b1dd21b92ef6247b38dc9de0c1baf4114f0d5236937e4f2434",
+    "hand_skills/086/evaluation/COMMON_SIGNED_MEDIA_QA_V2.json": "8603eda023e0ec00eab0992ee716247ab8341507cd2bd54c090199b957ef58e2"
+  },
+  "latest_count": 7,
+  "historical_count": 26,
+  "clips": [
+    {
+      "id": "current-0",
+      "title": "Full finger-driven signed reorientation: +30\u00b0 \u2192 \u221230\u00b0 \u2192 0\u00b0",
+      "section": "Latest components",
+      "badge": "NEW \u00b7 VERIFIED PREPARED SIMULATION",
+      "description": "A fresh 9.7-second simulation reorients a free-held screwdriver-shaped tool through all three targets. Each digit has independent force/geometry feedback; all five digits and palm support the goal holds. All seven arm reference targets remain fixed.",
+      "caption": "One prepared known-model case; +30\u00b0 hold 1.05 s, \u221230\u00b0 hold 0.304 s, final 0\u00b0 hold 0.37 s. Whole-run arm/finger positive axial work: 0.483%; highest movement ratio: 0.829% (5% limit). The independent replay matches every recorded state and contact. Continuous full turns, natural thumb wrapping, fresh randomized reliability and loaded industrial use remain open.",
+      "video": "/hand-skills/evidence/functional-skills/086-signed-reorientation-and-tool-loads-v1/root/media-signed-actual-v2/signed-sequence-native1x.mp4",
+      "poster": "/hand-skills/evidence/functional-skills/086-signed-reorientation-and-tool-loads-v1/root/media-signed-actual-v2/terminal.png",
+      "links": [
+        {
+          "label": "Independent full-sequence qualification",
+          "url": "/hand-skills/evidence/functional-skills/086-signed-reorientation-and-tool-loads-v1/evaluation/SIGNED_SEQUENCE_ACTUAL_QUALIFICATION_V1.json"
+        },
+        {
+          "label": "Native replay verification",
+          "url": "/hand-skills/evidence/functional-skills/086-signed-reorientation-and-tool-loads-v1/evaluation/signed-actual-native-v1/report.json"
+        },
+        {
+          "label": "Per-movement mechanical work",
+          "url": "/hand-skills/evidence/functional-skills/086-signed-reorientation-and-tool-loads-v1/evaluation/signed-actual-work-v1.json"
+        },
+        {
+          "label": "Native-speed video validation",
+          "url": "/hand-skills/evidence/functional-skills/086-signed-reorientation-and-tool-loads-v1/root/media-signed-actual-v2/REPORT.json"
+        },
+        {
+          "label": "Independent video/proof join",
+          "url": "/hand-skills/evidence/functional-skills/086-signed-reorientation-and-tool-loads-v1/evaluation/COMMON_SIGNED_MEDIA_QA_V2.json"
+        }
+      ]
+    },
+    {
+      "id": "current-1",
+      "title": "Turn the free-held tool +30\u00b0 with the fingers",
+      "section": "Latest components",
+      "badge": "INDEPENDENTLY VERIFIED \u00b7 FINGER-DRIVEN COMPONENT",
+      "description": "All seven arm targets stay fixed while independently controlled fingers turn the handle. The object then remains within the target tolerance with all five digits and palm supporting it for more than one second.",
+      "caption": "Fresh simulation run: 29.99\u00b0, 3.8 s including the hold; 525 paired quiet states. Positive arm-to-finger rotational work ratio: 0.265%. One prepared component, with no continuous-turn or hardware claim.",
+      "video": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/root/media-thirty-actual-v1/thirty-actual-native1x.mp4",
+      "poster": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/root/media-thirty-actual-v1/terminal.png",
+      "links": [
+        {
+          "label": "Independent component qualification",
+          "url": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/evaluation/ROOT_THIRTY_ACTUAL_QUALIFICATION_V1.json"
+        },
+        {
+          "label": "Mechanical work",
+          "url": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/evaluation/root-thirty-actual-work-v1.json"
+        },
+        {
+          "label": "Video validation",
+          "url": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/root/media-thirty-actual-v1/MEDIA_QA.json"
+        }
+      ]
+    },
+    {
+      "id": "current-2",
+      "title": "Thumb/index repositioning with the other fingers supporting",
+      "section": "Latest components",
+      "badge": "INDEPENDENTLY VERIFIED \u00b7 SIMULATION",
+      "description": "The hand transfers load to middle, ring, little and palm; thumb/index unload, withdraw, reposition, recontact and restore a five-finger hold.",
+      "caption": "Complete stationary regrasp: 9.058 seconds, including the full release and return. Arm targets stay fixed. This component does not turn the screwdriver.",
+      "video": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-ti-actual-v1/ti-withdraw-reset-recontact-native1x.mp4",
+      "poster": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-ti-actual-v1/terminal.png",
+      "links": [
+        {
+          "label": "Video validation",
+          "url": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-ti-actual-v1/MEDIA_QA.json"
+        }
+      ]
+    },
+    {
+      "id": "current-3",
+      "title": "Whole-hand button use: lighter handle",
+      "section": "Latest components",
+      "badge": "INDEPENDENTLY VERIFIED \u00b7 SIMULATION",
+      "description": "Thumb distal motion presses and releases the passive button three times. The thumb base, other four fingers and palm retain the free-held tool.",
+      "caption": "Prepared known-model case; three press\u2013release cycles and a half-second quiet hold. All five digit forces, palm and MC support are shown separately.",
+      "video": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m08-v1/whole-hand-button-native1x.mp4",
+      "poster": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m08-v1/terminal.png",
+      "links": [
+        {
+          "label": "Video validation",
+          "url": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m08-v1/MEDIA_QA.json"
+        }
+      ]
+    },
+    {
+      "id": "current-4",
+      "title": "Whole-hand button use: nominal handle",
+      "section": "Latest components",
+      "badge": "INDEPENDENTLY VERIFIED \u00b7 SIMULATION",
+      "description": "Thumb distal motion presses and releases the passive button three times. The thumb base, other four fingers and palm retain the free-held tool.",
+      "caption": "Prepared known-model case; three press\u2013release cycles and a half-second quiet hold. All five digit forces, palm and MC support are shown separately.",
+      "video": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m10-v1/whole-hand-button-native1x.mp4",
+      "poster": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m10-v1/terminal.png",
+      "links": [
+        {
+          "label": "Video validation",
+          "url": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m10-v1/MEDIA_QA.json"
+        }
+      ]
+    },
+    {
+      "id": "current-5",
+      "title": "Whole-hand button use: heavier handle",
+      "section": "Latest components",
+      "badge": "INDEPENDENTLY VERIFIED \u00b7 SIMULATION",
+      "description": "Thumb distal motion presses and releases the passive button three times. The thumb base, other four fingers and palm retain the free-held tool.",
+      "caption": "Prepared known-model case; three press\u2013release cycles and a half-second quiet hold. All five digit forces, palm and MC support are shown separately.",
+      "video": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m12-v1/whole-hand-button-native1x.mp4",
+      "poster": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m12-v1/terminal.png",
+      "links": [
+        {
+          "label": "Video validation",
+          "url": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-m12-v1/MEDIA_QA.json"
+        }
+      ]
+    },
+    {
+      "id": "current-6",
+      "title": "Whole-hand button use: lower sliding friction",
+      "section": "Latest components",
+      "badge": "INDEPENDENTLY VERIFIED \u00b7 SIMULATION",
+      "description": "Thumb distal motion presses and releases the passive button three times. The thumb base, other four fingers and palm retain the free-held tool.",
+      "caption": "Prepared known-model case; three press\u2013release cycles and a half-second quiet hold. All five digit forces, palm and MC support are shown separately.",
+      "video": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-f08-v1/whole-hand-button-native1x.mp4",
+      "poster": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-f08-v1/terminal.png",
+      "links": [
+        {
+          "label": "Video validation",
+          "url": "/hand-skills/evidence/functional-skills/084-finger-handoffs-and-tool-control-v1/tools/media-button-f08-v1/MEDIA_QA.json"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "title": "Pick, carry & place",
+      "section": "Grasp & move",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Acquire a three-finger grasp, lift clear of the table, carry to a goal, then release and withdraw.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-place/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-place/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Randomized boxes, cylinders and spheres; D1/D2 sensing. Straight tabletop placement.",
+      "limitation": "Precision fingertip grasp. Whole-hand enclosure and reliable palm seating remain open research.",
+      "metrics": [
+        {
+          "label": "Strict clean placement",
+          "value": "69/72",
+          "note": "Separate finite cohort; not pooled with other rows."
+        },
+        {
+          "label": "Stable placement criterion",
+          "value": "71/72",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "demonstrated",
+      "links": []
+    },
+    {
+      "id": "button",
+      "title": "Press & release a button",
+      "section": "Contact & mechanisms",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Approach a spring-loaded button, reach its required travel, hold it under load, and allow it to return.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-button/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-button/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Randomized position, tilt, size and hidden spring, mass, damping and friction.",
+      "limitation": "Calibrated tabletop mechanism with a tracked pose; camera-image perception is not tested.",
+      "metrics": [
+        {
+          "label": "Ordinary sensing \u00b7 D0/D1",
+          "value": "32/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        },
+        {
+          "label": "Noisy sensing \u00b7 D2",
+          "value": "16/16",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "demonstrated",
+      "links": []
+    },
+    {
+      "id": "push",
+      "title": "Push to a target",
+      "section": "Contact & mechanisms",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Establish fingertip contact and move a table-supported object toward a visible target.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-push/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-push/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Eight direction strata, randomized pose and size; hidden mass and surface friction.",
+      "limitation": "Tested on boxes and cylinders over a bounded tabletop range; difficult edge contact still fails.",
+      "metrics": [
+        {
+          "label": "Ordinary sensing \u00b7 D0/D1",
+          "value": "32/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        },
+        {
+          "label": "Noisy sensing \u00b7 D2",
+          "value": "30/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "demonstrated",
+      "links": []
+    },
+    {
+      "id": "slider",
+      "title": "Move a spring-loaded slider",
+      "section": "Contact & mechanisms",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Push along a rail, regulate the displaced hold, then unload and observe the slider return.",
+      "caption": "Selected clip from an earlier D2 slider cohort (15/16). The separate newer noisy follow-up scored 31/32; these different requests are not pooled.",
+      "video": "/hand-skills/demo/summary/media/earlier-slider/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-slider/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Randomized direction, size and position; hidden rail friction, mass, spring and damping.",
+      "limitation": "Four rail direction families and 25\u201365 mm strokes. Higher-noise sensing can still delay completion.",
+      "metrics": [
+        {
+          "label": "Ordinary sensing \u00b7 D0/D1",
+          "value": "32/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        },
+        {
+          "label": "Separate noisy follow-up \u00b7 D2",
+          "value": "31/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "demonstrated",
+      "links": []
+    },
+    {
+      "id": "lever",
+      "title": "Rotate & release a lever",
+      "section": "Contact & mechanisms",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Find the lever, follow its arc to a target angle, hold it, then separate without striking the stand.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-lever/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-lever/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Randomized mechanism heading, goal angle and hidden hinge dynamics; D0/D1 broad profile.",
+      "limitation": "Noisy lever experiments remain weaker; contact with the stand and delayed observation can still cause failures.",
+      "metrics": [
+        {
+          "label": "Broad lever profile \u00b7 D0/D1",
+          "value": "29/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "yaw",
+      "title": "Align object yaw",
+      "section": "Grasp & move",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Pick up a rectangular object, turn it with the arm and wrist, and place it at a commanded orientation.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-yaw/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-yaw/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Randomized rectangular objects, target displacement and yaw; D1/D2 sensing.",
+      "limitation": "Arm-mediated reorientation; finger-driven in-hand rotation has not been established.",
+      "metrics": [
+        {
+          "label": "Yaw-aligned placement \u00b7 D1/D2",
+          "value": "22/24",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "route",
+      "title": "Carry around an obstacle",
+      "section": "Grasp & move",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Plan a loaded path around a barrier, preserve the grasp, and settle the object at the destination.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-route/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-route/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Mapped barrier, randomized object and goal geometry; main D1 profile shown.",
+      "limitation": "Nominal geometry checks can miss loaded finger deflection and tracking errors. Pickup and release remain bottlenecks.",
+      "metrics": [
+        {
+          "label": "Mapped barrier \u00b7 main D1",
+          "value": "26/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "weak",
+      "links": []
+    },
+    {
+      "id": "insert",
+      "title": "Align & insert a block",
+      "section": "Grasp & move",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Acquire an upright block, match the receiving socket's yaw, lower it, and withdraw the fingers.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-insert/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-insert/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Randomized block dimensions, pose, mass, friction and socket geometry; main and stress cohorts separate.",
+      "limitation": "Rectangular 4\u20136 mm clearance. Precision plugs, tight fits and threaded mating remain future work.",
+      "metrics": [
+        {
+          "label": "Main insertion profile \u00b7 D1",
+          "value": "32/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        },
+        {
+          "label": "Stress insertion profile \u00b7 D2",
+          "value": "28/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "redirect",
+      "title": "Change pushing direction",
+      "section": "Contact & mechanisms",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Push to a first waypoint, separate, approach another side, and push toward a second waypoint.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-redirect/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-redirect/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Two ordered supported pushes with randomized object and waypoint geometry.",
+      "limitation": "Small16-scene confirmation; tipping and reacquiring side contact remain important failure modes.",
+      "metrics": [
+        {
+          "label": "Two-waypoint confirmation",
+          "value": "15/16",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "retrieve",
+      "title": "Release, regrasp & retrieve",
+      "section": "Composed sequences",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Insert and fully release a part, regrasp it, lift it out of the socket, and insert it again.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-retrieve/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-retrieve/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Fresh 32 randomized scenes;16 D0 and16 D1. One continuous free object, without resets or attachments.",
+      "limitation": "One generous-clearance rectangular socket. Stable precision grasping supports the sequence.",
+      "metrics": [
+        {
+          "label": "Full ordered retrieval cycle \u00b7 D0/D1",
+          "value": "31/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "transfer",
+      "title": "Transfer between two sockets",
+      "section": "Composed sequences",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Insert at the source, release, retrieve the part, carry it to a distinct destination, then insert and release again.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-transfer/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-transfer/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Rectangular 4\u20136 mm-clearance sockets, randomized transfer displacement and yaw;16 D0/16 D1.",
+      "limitation": "Latest cohort: 32/32 also passes under its matched previous controller; this cohort does not establish a reliability improvement.",
+      "metrics": [
+        {
+          "label": "Latest fresh transfer cohort \u00b7 D0/D1",
+          "value": "32/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "demonstrated",
+      "links": []
+    },
+    {
+      "id": "compartment",
+      "title": "Unlock, extract & relock",
+      "section": "Composed sequences",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Press an interlock, open the gate, push a free payload out, then actively close and relock the mechanism.",
+      "caption": "Earlier bounded profile. This video is illustrative; rates come from the complete stated cohorts.",
+      "video": "/hand-skills/demo/summary/media/earlier-compartment/workspace.mp4",
+      "poster": "/hand-skills/demo/summary/media/earlier-compartment/workspace-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Randomized gate and box/cylinder payload geometry and hidden dynamics;16 D0/16 D1.",
+      "limitation": "Full-cycle reliability is still low. Supported extraction, closing contact and handoff planning remain weak.",
+      "metrics": [
+        {
+          "label": "Full extraction and relock \u00b7 D0/D1",
+          "value": "20/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "weak",
+      "links": []
+    },
+    {
+      "id": "sequence",
+      "title": "Insert, operate & transfer",
+      "section": "Composed sequences",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Insert and release a part, operate a separate spring button with the ring finger, then retrieve and transfer the part.",
+      "caption": "Selected successful recording at native speed. This clip illustrates behavior; complete cohorts determine the success rates.",
+      "video": "/hand-skills/demo/summary/media/025-sequence-fresh-success-263000000/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/025-sequence-fresh-success-263000000/thumb-final.jpg",
+      "method": "Ordinary sensing",
+      "domain": "32 randomized part/socket/button scenes; hidden button mass, stiffness, damping and friction;16 D0/16 D1.",
+      "limitation": "The button is independent, not a socket interlock. The newer 32/32 and earlier 30/32 cohorts are separate; neither establishes arbitrary long-horizon tool use.",
+      "metrics": [
+        {
+          "label": "Newer composed-task cohort",
+          "value": "32/32",
+          "note": "Separate iteration-025 cohort; not pooled with the earlier 30/32."
+        },
+        {
+          "label": "Full ordered sequence \u00b7 D0/D1",
+          "value": "30/32",
+          "note": "Separate finite cohort; not pooled with other rows."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "axial",
+      "title": "Tripod finger-driven axial rotation",
+      "section": "In-hand manipulation",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Acquire and carry a cylinder, rotate it 16\u201324\u00b0 using the fingers with the arm fixed, then hold for two seconds.",
+      "caption": "Selected successful recording at native speed. This clip illustrates behavior; complete cohorts determine the success rates.",
+      "video": "/hand-skills/demo/summary/media/029-ordinary-large20-299700053/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/029-ordinary-large20-299700053/thumb-110.png",
+      "method": "Ordinary sensing \u00b7 three active digits",
+      "domain": "Passive cradle; randomized cylinder size, mass and friction; D0/D1 visual/proprioceptive/tactile packets. Mass and friction are hidden at execution.",
+      "limitation": "Ring and little are deliberately parked in this controller. This is a precision tripod skill, not firm whole-hand rotation. No arbitrary orientation, gaiting or loaded-tool qualification. Median full cycle: 19.12 simulated seconds.",
+      "metrics": [
+        {
+          "label": "Independent confirmation",
+          "value": "99/100",
+          "note": ""
+        },
+        {
+          "label": "Separate fresh screen",
+          "value": "32/32",
+          "note": ""
+        },
+        {
+          "label": "Median full cycle",
+          "value": "19.12 s",
+          "note": ""
+        }
+      ],
+      "snapshot_status": "demonstrated",
+      "links": []
+    },
+    {
+      "id": "transverse",
+      "title": "Tilt about two additional axes",
+      "section": "In-hand manipulation",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Finger-driven positive and negative X/Y rotations extend the axial primitive to two additional local axes.",
+      "caption": "Ordinary V3 fresh cohort, 8\u201312\u00b0 about the public X/Y axis. Functional success and continuous three-finger quality during the terminal 2 s hold are separate. Median strict success; final 2s angle/pose and three-digit load pass",
+      "video": "/hand-skills/demo/summary/media/transverse-orientation-transverse-fresh-018-D0-s299710018/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/transverse-orientation-transverse-fresh-018-D0-s299710018/thumb-terminal-native.png",
+      "method": "Ordinary sensing; separate teacher",
+      "domain": "8\u201312\u00b0 cylinder rotations from a passive cradle; D0/D1. Development and fresh requests are separate.",
+      "limitation": "The fresh cohort missed its qualification gate: D1 terminal-hold contact-quality success was 13/16. The planned 100-case confirmation was not run.",
+      "metrics": [
+        {
+          "label": "Fresh + terminal 2 s three-finger quality",
+          "value": "29/32",
+          "note": ""
+        },
+        {
+          "label": "Fresh task completion",
+          "value": "30/32",
+          "note": ""
+        },
+        {
+          "label": "Exposed development",
+          "value": "32/32",
+          "note": "Previously seen scenes; not independent reliability."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "wholehand",
+      "title": "Five-finger grasp, lift and stable hold",
+      "section": "Grasp & move",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "From a prepositioned open hand, five fingers grasp a cylinder, lift it about 19.5 mm, hold it unsupported for two seconds and return it to the tabletop while still gripping, in 6.174 seconds.",
+      "caption": "Actual native 1\u00d7 replay: prepositioned open hand, independent five-digit closure, direct thumb opposition, ~19.5 mm lift, continuous 2 s unsupported hold and supported reseat. One exposed teacher case; no autonomous reach or arbitrary-object qualification.",
+      "video": "/hand-skills/demo/summary/media/wholehand-open-full-cycle/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/wholehand-open-full-cycle/thumb-terminal.png",
+      "method": "Privileged simulation teacher",
+      "domain": "Prepositioned open hand around an upright 35 \u00d7 140 mm, 96 g cylinder, friction 0.20, finite tabletop; explicit legacy collision algorithm and privileged pose/contact teacher. Separate corners: 76.8/115.2 g \u00d7 friction 0.15/0.30. Original and measured-reaction-repaired versions are separate; the four repair cases are already exposed, not held-out reliability tests. Earlier brace-based and prepared-start results remain separate.",
+      "limitation": "Original mass/friction screen: 2/4; measured arm-reaction compensation: 3/4 on the same exposed cases. The heavy, low-friction case stays held by all five fingers but settles about 0.7 mm, then stops on little-finger posture tracking while chasing fixed contact-force targets. A separate 20\u00b0 whole-hand rotation request failed: only 0.0032\u00b0 actual axial motion before stopping. Separate torque holding succeeds at \u00b10.02 N\u00b7m, but the larger-load request stops at its 7 N palm planning margin. No industrial or broad geometry qualification.",
+      "metrics": [
+        {
+          "label": "Nominal open\u2013grasp\u2013lift\u2013hold\u2013reseat",
+          "value": "6.174 s",
+          "note": "One linked physical trajectory, no reset; prepositioned open-hand start."
+        },
+        {
+          "label": "Continuous unsupported five-finger hold",
+          "value": "2.0 s",
+          "note": ""
+        },
+        {
+          "label": "Original / repaired exposed corners",
+          "value": "2/4 \u2192 3/4",
+          "note": "Separate versions. Heavy low-friction case remains held but settles, then stops on little-finger posture tracking."
+        },
+        {
+          "label": "Separate retained torque pulses",
+          "value": "\u00b10.02 N\u00b7m",
+          "note": "Revised force control: 0.034\u00b0 peak rotation and 0.022 mm drift; one matched checkpoint, no population reliability claim."
+        },
+        {
+          "label": "Separate 20\u00b0 whole-hand rotation",
+          "value": "FAIL",
+          "note": "Only 0.0032\u00b0 actual axial progress. Firm holding does not establish active rotation."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "held-button",
+      "title": "Operate a button while holding the body",
+      "section": "Tool interactions",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Stabilize a free-held body with thumb and middle while the index presses, holds and releases its spring-loaded button.",
+      "caption": "Selected successful recording at native speed. This clip illustrates behavior; complete cohorts determine the success rates.",
+      "video": "/hand-skills/demo/summary/media/029-held-button-ordinary-v4-confirm100-D1-median-pass/hand.mp4",
+      "poster": "/hand-skills/demo/summary/media/029-held-button-ordinary-v4-confirm100-D1-median-pass/hand-contact.png",
+      "method": "Ordinary sensing",
+      "domain": "Hidden mass \u00b120%, effective friction 0.45\u20130.95 and spring 200\u2013400 N/m; D0/D1. No autonomous acquisition of arbitrary remotes.",
+      "limitation": "96/100 overall meets the overall threshold, but noisy sensing is 46/50, below the 47/50 subgroup gate. Prepared grasp and one thin body family.",
+      "metrics": [
+        {
+          "label": "Independent full cycles",
+          "value": "96/100",
+          "note": ""
+        },
+        {
+          "label": "Noisier-sensing subset",
+          "value": "46/50",
+          "note": "Below the predeclared 47/50 gate."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "optics",
+      "title": "Turn a small optical adjuster",
+      "section": "Tool interactions",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Acquire opposed contacts, turn the adjuster, unload, release and retreat while preserving the output.",
+      "caption": "Selected successful recording at native speed. This clip illustrates behavior; complete cohorts determine the success rates.",
+      "video": "/hand-skills/demo/summary/media/029-optics-geometry16-geometry000/rear-pinch.mp4",
+      "poster": "/hand-skills/demo/summary/media/029-optics-geometry16-geometry000/rear-pinch-exact-terminal.png",
+      "method": "Privileged teacher; nominal-model development",
+      "domain": "Broader public knob/fixture geometries, prepared starts and ideal passive reduction. Real threads, backlash, two-axis alignment and hardware are untested.",
+      "limitation": "Hidden-physics execution remains 10/16. A newer nominal-model controller reaches 13/16 in separate development tests; those are not hidden-physics successes.",
+      "metrics": [
+        {
+          "label": "Hidden-physics full cycles",
+          "value": "10/16",
+          "note": ""
+        },
+        {
+          "label": "Separate nominal-model full cycles",
+          "value": "13/16",
+          "note": ""
+        },
+        {
+          "label": "Latest staging checks only",
+          "value": "14/16",
+          "note": "No complete cycles; not a task success rate."
+        }
+      ],
+      "snapshot_status": "weak",
+      "links": []
+    },
+    {
+      "id": "wrench",
+      "title": "Seat, turn & withdraw a wrench",
+      "section": "Tool interactions",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "A prepared wrench grip seats on a nut, turns under resistance, unloads and withdraws while retaining the tool.",
+      "caption": "Selected successful recording at native speed. This clip illustrates behavior; complete cohorts determine the success rates.",
+      "video": "/hand-skills/demo/summary/media/029-wrench-v15-5mNm-pass/jaw-top.mp4",
+      "poster": "/hand-skills/demo/summary/media/029-wrench-v15-5mNm-pass/jaw-top-17.612.jpg",
+      "method": "Privileged simulation teacher",
+      "domain": "Prepared 47 g flat 9 \u00d7 4.8 mm handle; bounded fixture and clearance.",
+      "limitation": "One 5 mN\u00b7m trial passes; the 10 mN\u00b7m trial fails terminal holding. This is a very low torque prototype, not industrial fastening.",
+      "metrics": [
+        {
+          "label": "5 mN\u00b7m exposed trial",
+          "value": "PASS",
+          "note": ""
+        },
+        {
+          "label": "10 mN\u00b7m exposed trial",
+          "value": "FAIL",
+          "note": ""
+        },
+        {
+          "label": "Passing cycle",
+          "value": "17.61 s",
+          "note": ""
+        }
+      ],
+      "snapshot_status": "weak",
+      "links": []
+    },
+    {
+      "id": "tweezers",
+      "title": "Hold & actuate tweezers",
+      "section": "Tool interactions",
+      "badge": "EARLIER SNAPSHOT \u00b7 HISTORICAL PASS",
+      "description": "Thumb and middle stabilize the tool root while the index regulates a spring leaf. The current branch passes prepared hold and empty-jaw cycling.",
+      "caption": "Earlier simplified raised-support prototype. This exposed success is separate from the current tabletop branch.",
+      "video": "/hand-skills/demo/summary/media/029-tweezers-free-full-cycle-exposed-pass/hand.mp4",
+      "poster": "/hand-skills/demo/summary/media/029-tweezers-free-full-cycle-exposed-pass/hand-contact.png",
+      "method": "Ordinary historical prototype; current privileged teacher",
+      "domain": "Earlier and current branches have different support geometry, tool/part models and criteria; their outcomes cannot be pooled.",
+      "limitation": "An earlier simplified raised-support prototype completed 1/4 exposed part-handling cycles. The current tighter tabletop branch has no actual part pickup yet; its route and initial copied-simulation checks pass.",
+      "metrics": [
+        {
+          "label": "Earlier exposed part-handling prototype",
+          "value": "1/4",
+          "note": ""
+        },
+        {
+          "label": "Current prepared hold / empty-jaw cycle",
+          "value": "PASS",
+          "note": ""
+        },
+        {
+          "label": "Current tabletop part pickup",
+          "value": "Not executed",
+          "note": ""
+        }
+      ],
+      "snapshot_status": "weak",
+      "links": []
+    },
+    {
+      "id": "driver",
+      "title": "Premounted screw guide \u00b7 wrist-driven",
+      "section": "Tool interactions",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "A small wrist turn advances a passive pitch-coupled screw guide, followed by tool return.",
+      "caption": "Selected successful recording at native speed. This clip illustrates behavior; complete cohorts determine the success rates.",
+      "video": "/hand-skills/demo/summary/media/029-rotary_thread-v3a-exposed005-full/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/029-rotary_thread-v3a-exposed005-full/thumb-final.jpg",
+      "method": "Exposed three-finger prototype",
+      "domain": "Premounted passive guide, not an arbitrary screw and screwdriver picked from a table.",
+      "limitation": "The audited example turns the tool about 50.8\u00b0 with the wrist and the screw about 31.5\u00b0, at only about 0.003 N\u00b7m. This is not finger-driven rotation or firm industrial screwdriver use. Engagement, thread starting and independent validation remain missing.",
+      "metrics": [
+        {
+          "label": "Exposed complete cycles",
+          "value": "15/18",
+          "note": ""
+        },
+        {
+          "label": "Guide advance only",
+          "value": "18/18",
+          "note": ""
+        }
+      ],
+      "snapshot_status": "weak",
+      "links": []
+    },
+    {
+      "id": "rotary-tool",
+      "title": "Wrist-driven cradled rotary tool",
+      "section": "Tool interactions",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "Acquire an upright cylinder from a passive cradle, operate a low-torque rotor with the wrist, unwind and park the tool.",
+      "caption": "Selected successful recording at native speed. This clip illustrates behavior; complete cohorts determine the success rates.",
+      "video": "/hand-skills/demo/summary/media/028-rotary-conditioned-cylinder-independent-full/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/028-rotary-conditioned-cylinder-independent-full/poster-thumb.jpg",
+      "method": "Ordinary sensing \u00b7 three-finger grip",
+      "domain": "Low-torque spring rotor; conditioned arm route, upright cylinders and explicit passive cradles; D0/D1 sensing.",
+      "limitation": "Ring and little remain parked. Strong evidence in a narrow low-torque cylinder/cradle domain does not establish firm five-finger tool use. Hex handles, useful torque and arbitrary acquisition are not established.",
+      "metrics": [
+        {
+          "label": "Independent full cycles",
+          "value": "100/100",
+          "note": ""
+        }
+      ],
+      "snapshot_status": "demonstrated",
+      "links": []
+    },
+    {
+      "id": "tool-press",
+      "title": "Transmit force through a handheld tool",
+      "section": "Tool interactions",
+      "badge": "EARLIER SNAPSHOT \u00b7 PASS",
+      "description": "A free-held tool operates a spring mechanism, unloads, then moves to supported placement.",
+      "caption": "Selected successful recording at native speed. This clip illustrates behavior; complete cohorts determine the success rates.",
+      "video": "/hand-skills/demo/summary/media/026-lateral-fresh-main-plusx-clear/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/026-lateral-fresh-main-plusx-clear/poster-thumb.jpg",
+      "method": "Ordinary sensing",
+      "domain": "Separate forward press, lateral load and cylindrical/hex handle families; rates refer to different cohorts.",
+      "limitation": "Bounded fixtures and handles. Lateral long-stroke control and reliable withdrawal remain weaker than nominal short-stroke use.",
+      "metrics": [
+        {
+          "label": "Free-tool pressing full cycles",
+          "value": "31/32",
+          "note": ""
+        },
+        {
+          "label": "Four-direction lateral full cycles",
+          "value": "31/32",
+          "note": ""
+        },
+        {
+          "label": "Cylinder / hex handle cohort",
+          "value": "31/32",
+          "note": ""
+        },
+        {
+          "label": "Sustained lateral follow-up",
+          "value": "15/16",
+          "note": ""
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "continuous-rotation",
+      "title": "Five-finger rotation: faster strokes; full turns pending",
+      "section": "In-hand manipulation",
+      "badge": "EARLIER SNAPSHOT \u00b7 COMPONENT PASS",
+      "description": "Bounded cylinder turns and a new selected cube quarter-turn have verified native execution. The live rotation teacher now invokes a supported middle/index exchange from current geometry and contact feedback, but continuous360degree rotation remains incomplete. The earlier longest partial cylinder turn remains193.95degrees.",
+      "caption": "ONE actual prepared cylinder, native3.000-5.920s. All1460 states,29motor commands and2920contact caches independently replay exactly. Final projected turn20.14deg, fullSO3error0.295deg, allfive quiet2.236s. Some fingers briefly unload during motion. Native1x recorded poses; no object/wrist assistance. This is not continuous full-turn rotation, ordinary sensing or a reliability cohort.",
+      "video": "/hand-skills/demo/summary/media/033-cylinder-fast20-five-finger-hold/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/033-cylinder-fast20-five-finger-hold/thumb-terminal.png",
+      "method": "Privileged native-state controller \u00b7 prepared start",
+      "domain": "40 mm diameter, 32 mm high cylinder, 50 g, friction 0.8; native left Sharpa HA4 + Franka. New stroke and hold at native 3.000\u20135.920 s. Earlier longer rotations remain separate cases in the same prepared domain.",
+      "limitation": "One exposed prepared40mm,50g,friction0.8 case. Final all-five support lasts2.236s; some fingers briefly unload during the moving segment. No acquisition, randomized reliability, repeated same-direction full turns, industrial-load or real-time/hardware qualification. The unchanged native physical guards and existing0.30rad research tracking scope apply.",
+      "metrics": [
+        {
+          "label": "Revised live 360\u00b0 controller",
+          "value": "Incomplete: 84.11\u00b0",
+          "note": "Recovered index supports the next half-degree for 2.52 s without losing contact; later middle-finger reshape stops on the contact-count rule. Different criteria and behavior from V1; neither is a completed turn."
+        },
+        {
+          "label": "Native search, longer rolling target",
+          "value": "+2.88\u00b0 in 8.00 s",
+          "note": "The requested ten-degree stroke failed. Index support remains above 0.659 N and at least four fingers oppose throughout; neighboring-finger self-contact reaches 1.9959/2 N."
+        },
+        {
+          "label": "Live controller, 360\u00b0 request",
+          "value": "Incomplete: 88.35\u00b0",
+          "note": "One reactive finger exchange and nine gaits in 30.29 simulated seconds. Stops on predicted loss of support. No reset, full revolution or final quiet hold."
+        },
+        {
+          "label": "New bounded cylinder turn + hold",
+          "value": "20.14 degrees /2.92s total",
+          "note": "0.92s planned moving/settling segment plus2s fixed-target retention. One prepared development case; no matched speed cohort."
+        },
+        {
+          "label": "Full3D error; five-finger quiet hold",
+          "value": "0.30 degrees;2.236s",
+          "note": "Every2ms, both native contact caches, actual pose/speed and opposed useful finger contacts. All1460 actual steps independently exact."
+        },
+        {
+          "label": "Final thumb / index / middle / ring / little",
+          "value": "0.56 /0.54 /0.58 /0.71 /0.54N",
+          "note": "Measured useful PP/MP/DP loads; no palm/housing or external support. Peak contact2.06N."
+        },
+        {
+          "label": "Earlier longest partial revolution",
+          "value": "193.95 degrees /20.88s",
+          "note": "Different controller and exposed development case; index participation weak. No full revolution."
+        },
+        {
+          "label": "Larger-turn repair still incomplete",
+          "value": "Contact and joint-range recovery",
+          "note": "Proactive finger-base clearance avoids the earlier collision. Later attempts regain normal load but can exhaust usable joint range. Failed private larger-goal requests are retained."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "five-finger-manipulation-grasp",
+      "title": "Five-finger holding and individual finger repositioning",
+      "section": "In-hand manipulation",
+      "badge": "EARLIER SNAPSHOT \u00b7 COMPONENT PASS",
+      "description": "The same prepared cube now completes a quarter-turn goal with linked middle/index support exchange and a final all-five quiet hold. Earlier index, little and thumb release/reshape/reload components remain available. Useful force is redistributed across independent fingers; this remains a precision manipulation grasp.",
+      "caption": "ONE exact continuation after audited little-finger recovery, native 18.200\u201321.320 s. All 1,560 new states and both caches independently exact. Three non-thumb carriers and opposition before thumb release; actual mesh clearance, then at least 0.12 rad negative thumb CMC_FE motion while free; actual reload and 2.004 s final all-five quiet hold. Original object/wrist anchors and feedforward unchanged. No new rotation goal or full-turn claim.",
+      "video": "/hand-skills/demo/summary/media/034-thumb-supported-workspace-recovery/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/034-thumb-supported-workspace-recovery/thumb-terminal.png",
+      "method": "Prepared native simulation teacher",
+      "domain": "Native LEFT HA4 Sharpa hand on Franka, full vendor collision geometry and original motor gains/effort limits. 50 g objects, sliding friction 0.80, condim4; 40 mm diameter x32mm cylinder and 40 mm cube. Existing legacy collision domain retained. Prepared palm-up arm presentation; native checkpoints/model/targets/feedforward are preserved.",
+      "limitation": "Prepared privileged teachers and exact motor replay. The new90degree trajectory has continuously opposed three-digit support and all-five final retention, but very little self-contact margin. Live exchange-to-turn retention is still unreliable; no repeatable full-turn cycle or randomized reliability established. Palm load is zero: no power-grasp enclosure claim.",
+      "metrics": [
+        {
+          "label": "Same-contact native rolling component",
+          "value": "+0.501\u00b0 in 0.238 s",
+          "note": "One prepared private checkpoint. All five fingers retain support, index load at least 1.088 N. The longer ten-degree request fails; this is not continuous-rotation reliability."
+        },
+        {
+          "label": "Middle/index support exchange with a useful stroke",
+          "value": "+3.479 degrees;2.036 s quiet",
+          "note": "One exact4,700 step continuation from actualthumb-recovery source. Middle yields, index MP reloads, middle returns, whole useful indexsupports true+.515deg despiteMP/DP load sharing. Allfive carry the finalquiet hold; no fullcycle/reliability claim."
+        },
+        {
+          "label": "Index release, free reshape and reload",
+          "value": "5.20 s; 2.010 s quiet hold",
+          "note": "All 2,600 native steps independently exact. Supported free interval 1.036 s; all owning meshes clear by 0.510 mm, followed by 0.123 rad actual IP motion while free and durable reload."
+        },
+        {
+          "label": "Little-finger recovery after 45-degree turn",
+          "value": "5.84 s; 2.028 s quiet hold",
+          "note": "All 2,920 new native steps independently exact. Supported free interval 0.662 s; 0.553 mm owning-mesh clearance, then 0.172 rad actual IP motion while free. Same object and original physical anchors."
+        },
+        {
+          "label": "Thumb workspace recovery after little finger",
+          "value": "3.12 s; 2.004 s quiet hold",
+          "note": "Exact 1,560-step continuation. Three non-thumb carriers precede thumb release; all thumb meshes clear by 0.580 mm, then 0.130 rad actual base-joint recovery while continuously free. Reload retains restored range."
+        },
+        {
+          "label": "Cylinder: terminal quiet all-five support",
+          "value": "2.932s",
+          "note": "3 s recorded settling ; T/I/M distal and R/L middle-link contacts; palm 0 N."
+        },
+        {
+          "label": "Cube: terminal quiet all-five support",
+          "value": "2.570s",
+          "note": "Both native force caches satisfy every quiet sample; palm 0 N."
+        },
+        {
+          "label": "Independent native verification",
+          "value": "1500 states per shape",
+          "note": "All states, motor commands and both contact-force caches replay exactly; not a population success rate."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    },
+    {
+      "id": "cube-reorientation",
+      "title": "Cube reorientation with continuous support",
+      "section": "In-hand manipulation",
+      "badge": "EARLIER SNAPSHOT \u00b7 PREPARED TASK PASS",
+      "description": "A complete prepared cube trajectory now reaches the 90\u00b0 target and holds quietly with all five fingers. The middle finger withdraws so the index can regain contact, then returns to share the load. The selected command sequence succeeds; the live reactive controller still needs repair.",
+      "caption": "One selected prepared 40 mm, 50 g cube at friction 0.8. A 90\u00b0 target reaches 88.66\u00b0 with 1.80\u00b0 full orientation error, followed by 3.14 s of quiet five-finger retention. Total simulated time: 49.10 s. The complete 24,549-step motor sequence and both contact caches independently replay exactly. Continuous opposing support is checked every 2 ms. Finger-driven motion; essentially fixed wrist. Self-contact force has only 0.00088 N margin. This is a privileged teacher and motor replay, not a reliable online policy or full revolution.",
+      "video": "/hand-skills/demo/summary/media/036-cube-supported-quarter-turn/thumb.mp4",
+      "poster": "/hand-skills/demo/summary/media/036-cube-supported-quarter-turn/thumb-terminal.png",
+      "method": "Privileged native-state controller \u00b7 prepared start",
+      "domain": "Native left Sharpa HA4 on Franka; a prepared 40 mm cube, 50 g, friction 0.8. Original collision geometry, gains, motor limits and feedforward. The complete new trajectory runs from native time 3.000 to 52.098 s. Earlier examples retain their separate scopes.",
+      "limitation": "One selected development trajectory from a prepared grasp, taking 49.1 simulated seconds. Final index load is about 0.162 N. Peak self-contact force is 1.99912 N, only 0.00088 N below the 2 N limit. These narrow margins do not establish robustness. The separate live 90\u00b0 and 360\u00b0 requests both stop at 88.35\u00b0 without a final quiet hold. No complete revolution, reliable online rotation, acquisition, industrial load or hardware performance is established. The earlier frozen private baseline remains 1/8; these exposed development examples do not change that rate. A revised live controller retains the index through the next stroke but stops later at 84.11\u00b0 during middle-finger reshaping. Native trajectory search also retains contact but stalls after a net 2.88\u00b0 over eight seconds. These are separate development tests, not successful full rotations.",
+      "metrics": [
+        {
+          "label": "New 90\u00b0 cube target",
+          "value": "88.66\u00b0 in 49.10 s",
+          "note": "Full orientation error 1.80\u00b0; final quiet hold with all five fingers 3.14 s. One selected development trajectory."
+        },
+        {
+          "label": "Independent replay and continuous support",
+          "value": "24,549 steps checked",
+          "note": "Both contact caches checked every 2 ms: at least three useful fingers and spatial opposition. All motor commands and native states match."
+        },
+        {
+          "label": "Self-contact force margin",
+          "value": "0.00088 N",
+          "note": "Peak 1.99912 N against the unchanged 2 N limit. This is a fragile selected success."
+        },
+        {
+          "label": "Live controller, 90\u00b0 request",
+          "value": "Incomplete: 88.35\u00b0",
+          "note": "Contact exchange completes, but the index loses support when turning resumes. No final quiet hold."
+        },
+        {
+          "label": "Separate original-objectX minus20-degree tilt",
+          "value": "-19.807 degrees /21.360 s",
+          "note": "Full 3D error1.072 deg; all five quiet2.034 s;10680actualstates/21360caches exact. Peak self1.998401/2N, margin0.001599N: close to the unchanged guard."
+        },
+        {
+          "label": "Separate original-objectY minus20-degree tilt",
+          "value": "-20.173 degrees /16.040 s",
+          "note": "Full 3D error0.385 deg; all five quiet2.032 s;8020actualstates/16040caches exact. Self contact 0, peak contact2.799N. This is a different prepared start from X."
+        },
+        {
+          "label": "Supported exchange plus useful nextstroke",
+          "value": "+3.479 degrees /9.400s",
+          "note": "Cumulative47.8358deg, not48deg of new motion. Entry MP332ms; middle/TIR 118 ms; true+.515deg while whole useful index in both caches>.241N; full goal error0.764 deg and all five quiet2.036 s.4700actualstates/9,400 caches exact."
+        },
+        {
+          "label": "One exposed case after SEARCH bookkeeping repair",
+          "value": "59.367 degrees / 11.760 s",
+          "note": "Full SO3 error 0.817 degrees; final all-five quiet hold 2.018 s; 5,880 actual native states/11,760 force caches independently exact. Initial thumb/little loads 0 N; peak self-contact 1.989/2 N."
+        },
+        {
+          "label": "Prospective frozen private baseline",
+          "value": "1 of 8 prepared starts qualified",
+          "note": "All eight remain in the denominator, including four initial support failures, two controller exceptions and one unadmitted first command. True case dynamics were known. The later paired repair is separate, not a new success-rate estimate."
+        },
+        {
+          "label": "New deeper expert-inspired grasp",
+          "value": "PRIVATE retention only",
+          "note": "1,120 native steps/2.24 s; 2.016 s all-five quiet hold, self-contact 0. Its separate 90-degree trial remains incomplete. No actual, acquisition, expert-policy transfer or rotation credit from this hold."
+        },
+        {
+          "label": "New continuously supported 60-degree goal",
+          "value": "60.15 degrees / 14.00 s",
+          "note": "Full 3D error 0.964 degrees; final all-five quiet hold 2.004 s. All 7,000 states and both force caches independently exact; zero support gaps. One prepared development case."
+        },
+        {
+          "label": "New firm cube turn and quiet hold",
+          "value": "21.36 degrees / 2.80 s",
+          "note": "Full 3D goal error 1.38 degrees; final all-five quiet hold 2.020 s. All 1,400 recorded native steps and both force caches independently exact."
+        },
+        {
+          "label": "Support throughout the new trajectory",
+          "value": "At least 3 digits; zero gaps",
+          "note": "Every 2 ms, both native force caches: useful digit load >0.1 N plus spatially opposing contact ports. All five contribute over the sequence; final T/I/M/R/L loads 0.75/0.50/0.71/0.77/0.73 N."
+        },
+        {
+          "label": "Separate slower continuous-support baseline",
+          "value": "19.17 degrees / 7.16 s",
+          "note": "Same exposed prepared domain; 2.034 s final all-five quiet hold. Different planning force goals; this is a development comparison, not a matched speed/reliability cohort."
+        },
+        {
+          "label": "New 45-degree cube target",
+          "value": "44.52 degrees / 9.36 s",
+          "note": "Full 3D error 0.52 degrees; final five-finger quiet hold 2.016 s. All 4,680 native simulation steps independently exact. One prepared development case."
+        },
+        {
+          "label": "New fresh prepared20-degree goal",
+          "value": "21.11 degrees /2.88s total",
+          "note": "1440 actual native steps independently exact; includes the final2.032-second quiet hold. One prepared development case."
+        },
+        {
+          "label": "Full3D goal error; five-finger dwell",
+          "value": "1.15 degrees;2.032s",
+          "note": "No cube symmetry discount. Every2ms, both force caches, actual pose/speed and opposed contact support."
+        },
+        {
+          "label": "Final thumb / index / middle / ring / little",
+          "value": "0.62 /0.24 /0.44 /0.52 /0.28N",
+          "note": "Allfive provide measured useful phalange support; palm and external support0. Peak contact2.18N; self-contact0.56N."
+        },
+        {
+          "label": "Earlier linked quarter-turn development",
+          "value": "90.70 degrees /77.90s",
+          "note": "Includes controller changes at exact preserved states; not a fresh frozen-policy success."
+        },
+        {
+          "label": "Retained 90-degree attempt remains incomplete",
+          "value": "55.11 degrees toward 90",
+          "note": "Private workspace-restoring attempt ends on missing index contact despite recovered bend. It remains a failed larger-goal request, not an actual success."
+        },
+        {
+          "label": "Supported finger-role exchange",
+          "value": "6.246 s; quiet hold 2.036 s",
+          "note": "Middle unloads, index lands with retained support, then middle returns. All five contribute over time; four support the final hold. Peak contact 3.52 N; no self, fixture or external support contact."
+        }
+      ],
+      "snapshot_status": "developing",
+      "links": []
+    }
+  ],
+  "note": "Presentation aggregation only. One new prepared086 case and earlier independent domains; no pooled reliability estimate."
+}
